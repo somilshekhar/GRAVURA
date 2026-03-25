@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GRAVURA | Cinematic Creative Studio</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@900&amp;family=DM+Sans:wght@400;500;700&amp;family=DM+Serif+Display&amp;family=Playfair+Display:ital,wght@1,700;1,900&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#0E0E0E',
+              dark: '#131313',
+              red: '#E8001A',
+              muted: '#888884',
+            }
+          },
+          fontFamily: {
+            sans: ['DM Sans', 'sans-serif'],
+            condensed: ['Barlow Condensed', 'sans-serif'],
+            serif: ['DM Serif Display', 'serif'],
+            italicSerif: ['Playfair Display', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+<!-- Custom Styles for Typography Effects -->
+<style data-purpose="custom-typography">
+    .text-outline {
+      -webkit-text-stroke: 1px #FFFFFF;
+      color: transparent;
+    }
+    .marquee-content {
+      animation: marquee 30s linear infinite;
+    }
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .hover-reveal-img {
+      transition: opacity 0.4s ease;
+    }
+  </style>
+</head>
+<body class="bg-brand-black text-white font-sans selection:bg-brand-red selection:text-white">
+<!-- BEGIN: Navigation -->
+<nav class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 py-8 md:px-12 mix-blend-difference" data-purpose="main-navigation">
+<div class="text-2xl font-condensed tracking-tighter font-black">GRAVURA</div>
+<div class="hidden md:flex gap-10 text-xs font-bold uppercase tracking-widest">
+<a class="hover:text-brand-red transition-colors" href="#">Works</a>
+<a class="hover:text-brand-red transition-colors" href="#">Services</a>
+<a class="hover:text-brand-red transition-colors" href="#">Studio</a>
+<a class="hover:text-brand-red transition-colors" href="#">Contact</a>
+</div>
+<div class="md:hidden">
+<div class="w-8 h-[2px] bg-white mb-2"></div>
+<div class="w-8 h-[2px] bg-white"></div>
+</div>
+</nav>
+<!-- END: Navigation -->
+<!-- BEGIN: Hero Section -->
+<header class="relative h-screen w-full overflow-hidden flex items-center justify-start px-6 md:px-12 pt-20" data-purpose="hero-section">
+<!-- Atmospheric Background Image -->
+<div class="absolute inset-0 z-0">
+<img alt="Cinematic Studio Background" class="w-full h-full object-cover opacity-25" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTs80XywUiosCkqwX8ilVi_6U39llyIryqA6MzW5R8vssuzeLGhmwTYVQcmpAnoQkIyNPD5_qZuB3kDiwmffy26pnMu0hFQTwGsAUl5rnMpuD5SXcR0ou8NrsQpJkMKlOtqIf2jETqmHQhJuIHgBEifbrZosnGm-R_B8Wz16s6IFpYKPP6hlzP7LOhWlsuM2YwIz1TWz--_IgDp2_qT4SP-c_elieM3g9Iz8QNTE3Gakq_4QvLtfPKvFfZyqvO1zQOBmi1BDkxL2N7"/>
+<div class="absolute inset-0 bg-gradient-to-t from-brand-black via-transparent to-transparent"></div>
+</div>
+<!-- Hero Content -->
+<div class="relative z-10 w-full max-w-7xl">
+<h1 class="flex flex-col leading-[0.85] text-[18vw] md:text-[14vw] font-condensed font-black uppercase tracking-tighter">
+<span class="block text-white">WE CRAFT</span>
+<span class="block text-outline">SHARP</span>
+<span class="block font-italicSerif italic text-brand-red normal-case lowercase -mt-[2vw] ml-[5vw] drop-shadow-2xl">signals</span>
+</h1>
+<div class="mt-8 max-w-md ml-[2vw] text-brand-muted uppercase tracking-widest text-[10px] md:text-xs">
+        [ Based in Berlin ] <span class="mx-2">◆</span> [ Worldwide Impact ]
+        <p class="mt-4 normal-case text-sm leading-relaxed tracking-normal font-medium text-gray-400">
+          A disruptive creative studio specializing in high-fidelity cinematic experiences for brands that refuse to blend into the white noise.
+        </p>
+</div>
+</div>
+</header>
+<!-- END: Hero Section -->
+<!-- BEGIN: White Marquee -->
+<section class="bg-white py-4 md:py-6 overflow-hidden border-y border-white" data-purpose="industry-marquee">
+<div class="flex whitespace-nowrap marquee-content">
+<div class="flex items-center gap-8 px-4 text-brand-black font-condensed font-black text-2xl md:text-4xl uppercase">
+<span>Web Design ◆ Photography ◆ Creative Strategy ◆ Cinematography ◆ Brand Identity ◆ Motion ◆ Web Design ◆ Photography ◆ Creative Strategy ◆ Cinematography ◆ Brand Identity ◆ Motion ◆</span>
+</div>
+<div class="flex items-center gap-8 px-4 text-brand-black font-condensed font-black text-2xl md:text-4xl uppercase">
+<span>Web Design ◆ Photography ◆ Creative Strategy ◆ Cinematography ◆ Brand Identity ◆ Motion ◆ Web Design ◆ Photography ◆ Creative Strategy ◆ Cinematography ◆ Brand Identity ◆ Motion ◆</span>
+</div>
+</div>
+</section>
+<!-- END: White Marquee -->
+<!-- BEGIN: Works Grid -->
+<main class="bg-brand-black py-24 px-4 md:px-0" data-purpose="portfolio-grid">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-1 md:gap-4 auto-rows-auto">
+<!-- Project 1 (Large Square Left) -->
+<div class="md:col-span-7 group overflow-hidden relative aspect-[4/5]">
+<img alt="Project Neon" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBRvsjUi3mxnpi4D0WnAllv_YoaXzNn3mHhacAR4U03SY2hpw8nx-Y3O6z7MOHZUQAqRKT5i4r50mGm4pLildxHK84dnz50nAa1UPQNtWp45NGEygZETzw_pLovcS-bvndlZiQzl5f4p1-JCZ0GcZXJ3f_XjoZexVU4zVJQ1dHDNLLk9K8NA2PkbF7vAOfwC_lNZpl7ErJ4xPJNijh3Di5_cXFjIwTaA718AYmfYMx-OcGus6Lsi61063CGZ8hQXwXnVCYqg3GgYEd"/>
+<div class="absolute bottom-6 left-6 md:bottom-12 md:left-12">
+<p class="text-brand-red font-bold text-xs mb-2 tracking-[0.2em]">[ 01 / BRANDING ]</p>
+<h3 class="text-4xl md:text-6xl font-condensed font-black uppercase">Obsidian Core</h3>
+</div>
+</div>
+<!-- Project 2 (Small Rectangle Right) -->
+<div class="md:col-span-5 group overflow-hidden relative aspect-[3/4] md:mt-24">
+<img alt="Project Noir" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCO7W8Cl6jYMq1uziR8MIkEu-LC4JRKlkFZU1OqH0ctqXXwwVil0yY4xqy6upS5tiy8AjrJs2nFQnidKtRAYhcDdMMCWXDQnjXNxP0gxKxSB0Xme1fEuaCot-KH7v_OqviQR6zSZ0l8kNQxnGRbvNhFb7p2olezjfwua_Tj4j87I38L-iGV1nsX6yYgw3rpysY4xIc0X_gvLs4uxRL3D7TKz3cHLfr5xM_Z-l31FVO-G-wDgAV6ywVRAYVagIilD5nIumJAEaLfm91s"/>
+<div class="absolute bottom-6 left-6 md:bottom-12 md:left-12">
+<p class="text-brand-red font-bold text-xs mb-2 tracking-[0.2em]">[ 02 / PHOTO ]</p>
+<h3 class="text-4xl md:text-5xl font-condensed font-black uppercase">Vanguard Series</h3>
+</div>
+</div>
+<!-- Project 3 (Small Bottom Left) -->
+<div class="md:col-span-5 group overflow-hidden relative aspect-[4/5] md:-mt-20">
+<img alt="Project Smoke" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcQO6h6JCbFw8xybFC9-SrV7inR8rC7cP6vR3Dx77wsHPRoZ2kjyLl3vEKH8Zp0e0ZfGdEHygS3lMZp7eadL2MUfJfhClFe8Uiu5OK6ApWr2dzyntdFTY3KHAmfXQ_h3rKmt6jj3EiJIqPPsU1EcSs5uU3R1ZkFFV9qAHQE60Qrel87egjfCUUG0yXZKmox0bFpHYByL8051GPFtgtYY3MvidL5Lob75RaLLCmFd-5iOqp7LdrltBlzQ_7Qddod4l3IMUjviu07sNz"/>
+<div class="absolute bottom-6 left-6 md:bottom-12 md:left-12">
+<p class="text-brand-red font-bold text-xs mb-2 tracking-[0.2em]">[ 03 / EDITORIAL ]</p>
+<h3 class="text-4xl md:text-5xl font-condensed font-black uppercase">The Void</h3>
+</div>
+</div>
+<!-- Project 4 (Large Bottom Right) -->
+<div class="md:col-span-7 group overflow-hidden relative aspect-[16/10]">
+<img alt="Project Light" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmfQejDzZbmd1h9Cqgfd3FnfgCKWAEuzPQx7BxcelQnImYMxwu-Cs8j79vBNdU1XZvDMaJ1cTDRZbUhELSHmVJ2YQlk-VSqe2zEfVcEp9HeHHyXeW7oFhNlWhiI_gfXg7_4hF_cQbWtjQ1ier-j9xM3aK7mHEazP695i2YwO1omZ3penpk8Xa24pR3B0iR7pYMYrZEpygi4KGHkjKoxAnfmJloZ4z3wYd6ozjg-GEeT6lb0S28COF4c9bMu0DT1aE8an5eeWHmg_PB"/>
+<div class="absolute bottom-6 left-6 md:bottom-12 md:left-12">
+<p class="text-brand-red font-bold text-xs mb-2 tracking-[0.2em]">[ 04 / WEB ]</p>
+<h3 class="text-4xl md:text-6xl font-condensed font-black uppercase">Fractal Motion</h3>
+</div>
+</div>
+</div>
+</main>
+<!-- END: Works Grid -->
+<!-- BEGIN: Services Section -->
+<section class="bg-brand-dark py-24 md:py-40 px-6 md:px-12" data-purpose="services-list">
+<div class="max-w-7xl mx-auto">
+<header class="mb-20">
+<p class="text-brand-red font-bold text-sm tracking-[0.3em] mb-4">[ CAPABILITIES ]</p>
+<h2 class="text-6xl md:text-9xl font-condensed font-black uppercase leading-none">
+          WHAT WE <span class="font-italicSerif italic text-brand-red normal-case">do.</span>
+</h2>
+</header>
+<div class="border-t border-white/10">
+<!-- Service Item 01 -->
+<div class="group flex flex-col md:flex-row items-start md:items-center py-10 md:py-16 border-b border-white/10 hover:bg-white/5 transition-colors px-4 cursor-default">
+<span class="text-brand-red font-bold text-xl mb-4 md:mb-0 md:w-32">01.</span>
+<h3 class="text-4xl md:text-7xl font-serif flex-grow uppercase">Art Direction</h3>
+<p class="md:w-1/3 text-brand-muted text-sm leading-relaxed mt-4 md:mt-0">
+            Translating core brand values into visual narratives that command attention and respect in saturated markets.
+          </p>
+</div>
+<!-- Service Item 02 -->
+<div class="group flex flex-col md:flex-row items-start md:items-center py-10 md:py-16 border-b border-white/10 hover:bg-white/5 transition-colors px-4 cursor-default">
+<span class="text-brand-red font-bold text-xl mb-4 md:mb-0 md:w-32">02.</span>
+<h3 class="text-4xl md:text-7xl font-serif flex-grow uppercase">Digital Craft</h3>
+<p class="md:w-1/3 text-brand-muted text-sm leading-relaxed mt-4 md:mt-0">
+            High-fidelity web experiences that merge brutalist aesthetics with seamless interaction and performance.
+          </p>
+</div>
+<!-- Service Item 03 -->
+<div class="group flex flex-col md:flex-row items-start md:items-center py-10 md:py-16 border-b border-white/10 hover:bg-white/5 transition-colors px-4 cursor-default">
+<span class="text-brand-red font-bold text-xl mb-4 md:mb-0 md:w-32">03.</span>
+<h3 class="text-4xl md:text-7xl font-serif flex-grow uppercase">Cinematography</h3>
+<p class="md:w-1/3 text-brand-muted text-sm leading-relaxed mt-4 md:mt-0">
+            Editorial grade motion and photography that tells a story without saying a word. Moody, dark, and precise.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Services Section -->
+<!-- BEGIN: About Section -->
+<section class="bg-brand-black py-24 md:py-48 px-6 md:px-12 overflow-hidden" data-purpose="about-manifesto">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-16 md:gap-24 items-start">
+<div class="md:w-2/3">
+<h2 class="text-5xl md:text-8xl font-condensed font-black uppercase leading-[0.9] italic tracking-tight">
+          WE ARE THE <span class="font-italicSerif text-brand-red not-italic font-black">ECHO</span> IN THE NOISE
+        </h2>
+<p class="mt-12 text-xl text-brand-muted max-w-2xl leading-relaxed">
+          Based at the intersection of cinematic art and functional design. We don't believe in trends. We believe in visual gravity.
+        </p>
+</div>
+<div class="md:w-1/3 flex flex-col gap-12">
+<div class="border-l-4 border-brand-red pl-6">
+<span class="text-brand-red font-black text-6xl block mb-2 font-condensed">140+</span>
+<span class="text-brand-muted uppercase tracking-widest text-xs font-bold">Projects Delivered</span>
+</div>
+<div class="border-l-4 border-brand-red pl-6">
+<span class="text-brand-red font-black text-6xl block mb-2 font-condensed">18</span>
+<span class="text-brand-muted uppercase tracking-widest text-xs font-bold">Design Awards</span>
+</div>
+<div class="border-l-4 border-brand-red pl-6">
+<span class="text-brand-red font-black text-6xl block mb-2 font-condensed">09</span>
+<span class="text-brand-muted uppercase tracking-widest text-xs font-bold">Years of Impact</span>
+</div>
+</div>
+</div>
+</section>
+<!-- END: About Section -->
+<!-- BEGIN: Footer -->
+<footer class="bg-brand-dark py-32 px-6 md:px-12 relative overflow-hidden" data-purpose="footer-cta">
+<!-- Visual background accent -->
+<div class="absolute top-0 right-0 w-1/2 h-full bg-brand-red/5 skew-x-12 translate-x-1/2"></div>
+<div class="max-w-7xl mx-auto relative z-10">
+<div class="flex flex-col items-center text-center">
+<p class="text-brand-muted font-bold tracking-[0.4em] uppercase text-xs mb-8">[ READY TO START? ]</p>
+<a class="group" href="mailto:hello@gravura.studio">
+<h2 class="text-6xl md:text-[10rem] font-condensed font-black uppercase leading-none">
+            Let's build <br/>
+<span class="font-italicSerif italic text-brand-red normal-case group-hover:underline decoration-brand-red underline-offset-8">something.</span>
+</h2>
+</a>
+</div>
+<div class="mt-32 pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-2xl font-condensed font-black tracking-tighter">GRAVURA</div>
+<div class="flex gap-8 text-brand-muted uppercase tracking-widest text-[10px] font-bold">
+<a class="hover:text-white" href="#">Instagram</a>
+<a class="hover:text-white" href="#">Behance</a>
+<a class="hover:text-white" href="#">Dribbble</a>
+<a class="hover:text-white" href="#">LinkedIn</a>
+</div>
+<div class="text-brand-muted text-[10px] uppercase font-bold tracking-widest">
+          © 2024 GRAVURA STUDIO. ALL RIGHTS RESERVED.
+        </div>
+</div>
+</div>
+</footer>
+<!-- END: Footer -->
+</body></html>
